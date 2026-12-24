@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vega Cloud is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Vega Cloud, Inc. is a multi-cloud FinOps company headquartered in Liberty Lake, Washington, that sells an enterprise cloud cost management SaaS platform. Its products include Vega Inform (cost allocation, chargeback/showback, anomaly detection and spend analysis), Vega Optimize (optimization opportunities across clouds), Vega Operate, Vega Datametry and Enterprise Agreement Support, plus billing-error detection and FinOps expertise for enterprises and managed service providers. Its Docusaurus documentation site lists an API reference section. Third-party reporting (CB Insights, SHI) indicates the company has entered an Assignment for the Benefit of Creditors and customers are being transitioned; the company was listed on Nasdaq Private Market.
+
+**Areas:** Company · FinOps · Cloud Cost Management · Cloud Optimization · Multi-Cloud · SaaS
+
+## Vega Cloud on APIs.io
+
+Everything profiled for Vega Cloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vega-cloud/](https://apis.io/providers/vega-cloud/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Vega Data API](https://apis.io/apis/vega-cloud/vega-data-api/) — Programmatic access to report data stored in the Vega Platform (anomalies detected, resource costs, reservation utilization, tagging data, discovered…
+- [Vega API](https://apis.io/apis/vega-cloud/vega-api/) — Endpoints for integrating with the Vega Platform programmatically, covering users and their permissions, provider accounts, resources, schedules (policies)…
+- [Vega Cloud Clients API](https://apis.io/apis/vega-cloud/vega-cloud-clients-api/) — The Clients API from Vega Cloud, for clients.
+- [Vega Cloud Expiration API](https://apis.io/apis/vega-cloud/vega-cloud-expiration-api/) — The Expiration API from Vega Cloud, for expiration.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vega Cloud Agentic Access](https://apis.io/agentic-access/vega-cloud/vega-cloud-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [ClientCreateRequestBody](https://apis.io/schemas/vega-cloud/vega-cloud-client-create-request-body/)
+- [ClientCreateResponseBody](https://apis.io/schemas/vega-cloud/vega-cloud-client-create-response-body/)
+- [GetClientsResponseBody](https://apis.io/schemas/vega-cloud/vega-cloud-get-clients-response-body/)
+- [GetExpirationDurationMappingsResponseBody](https://apis.io/schemas/vega-cloud/vega-cloud-get-expiration-duration-mappings-response-body/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vega Cloud Context](https://apis.io/jsonld/vega-cloud/vega-cloud-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vega Cloud API Rules](https://apis.io/rules/vega-cloud/vega-cloud-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vega Cloud Authentication](https://apis.io/security/vega-cloud/vega-cloud-authentication/)
+- [Vega Cloud Domain Security](https://apis.io/security/vega-cloud/vega-cloud-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.vegacloud.io/)
+- [Documentation](https://docs.vegacloud.io/)
+- [Getting started](https://docs.vegacloud.io/docs/category/-onboarding-guide)
+- [Privacy policy](https://www.vegacloud.io/privacy-policy/)
+- [GitHub](https://github.com/vegacloud)
+
+## API Evangelist rating
+
+**Kin Score 43.5** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 67.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 8.5 |
+
+**Agent readiness 34.7** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vega-cloud/](https://apis.io/providers/vega-cloud/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vega Cloud: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vega-cloud/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
